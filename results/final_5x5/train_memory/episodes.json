@@ -1,0 +1,426 @@
+[
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "success": false,
+    "final_score": 0,
+    "useful_actions": [
+      "go north",
+      "insert cookbook into toolbox",
+      "take cookbook from toolbox",
+      "go south",
+      "go west",
+      "insert cookbook into oven",
+      "examine cookbook",
+      "go east",
+      "go north",
+      "close toolbox",
+      "open toolbox",
+      "close wooden door"
+    ],
+    "failed_actions": [],
+    "reflection": "The agent was tasked with cooking a meal by checking a cookbook in the kitchen for a recipe, gathering ingredients, and following preparation steps. The episode ended with a score of 0 after 31 steps, having only obtained and examined the cookbook but never progressed to gathering or preparing any ingredients.",
+    "reusable_strategy": "In cooking tasks, first obtain and read the cookbook to learn the recipe. Then systematically gather all required ingredients from containers and tools. Follow the recipe's directions in order using the appropriate tools and cooking appliances. Finally, combine prepared ingredients to make the meal. Always check the current room's contents and admissible commands before acting.",
+    "failure_modes": [
+      "Never gathered any ingredients after reading the recipe",
+      "Wasted steps moving between rooms without purpose",
+      "Repeatedly inserted and removed the cookbook from containers",
+      "Failed to use the knife or any cooking appliance",
+      "Never attempted to take or use any ingredient",
+      "Got stuck in a loop of opening/closing containers and moving between rooms"
+    ],
+    "retrieval_keywords": [
+      "cooking task",
+      "cookbook recipe",
+      "ingredient gathering",
+      "food preparation",
+      "kitchen appliances",
+      "chopping dicing slicing",
+      "grilling roasting",
+      "meal assembly"
+    ],
+    "failure_point": "After reading the cookbook recipe at step 25, the agent immediately left the kitchen and never returned to gather ingredients or perform any cooking actions.",
+    "likely_cause": "The agent failed to translate the recipe instructions into actionable steps. It read the recipe (which required banana, white onion, pork chop and directions to chop, grill, dice, roast, slice, roast) but then abandoned the kitchen to wander aimlessly, never attempting to take any ingredient or use any tool.",
+    "repair_strategy": "After reading the recipe, immediately take inventory of available ingredients and tools in the current room. If ingredients are in containers (fridge), take them. If tools are visible (knife), take them. Then follow each recipe direction sequentially: chop the banana, grill the banana, dice the onion, roast the onion, slice the pork chop, roast the pork chop, then prepare the meal. Use the stove/oven/BBQ for cooking actions.",
+    "avoid": [
+      "Do not leave the kitchen after reading the recipe until all available ingredients and tools have been collected",
+      "Do not insert the cookbook into containers after reading it - keep it in inventory for reference",
+      "Do not wander between rooms without a clear purpose related to the recipe",
+      "Do not repeatedly open/close containers without taking or using their contents"
+    ],
+    "waste_steps": [
+      "insert cookbook into fridge (step 16) - pointless container manipulation",
+      "take cookbook from fridge (step 17) - undoing previous waste",
+      "insert cookbook into toolbox (step 20) - pointless container manipulation",
+      "take cookbook from toolbox (step 21) - undoing previous waste",
+      "insert cookbook into oven (step 24) - pointless container manipulation",
+      "close toolbox (step 28) - no purpose",
+      "open toolbox (step 29) - no purpose",
+      "close wooden door (step 30) - no purpose"
+    ],
+    "completed_phases": [
+      "Obtained the cookbook from the kitchen table",
+      "Read the cookbook to learn the recipe (banana, white onion, pork chop with specific preparation steps)"
+    ],
+    "current_failure_stage": "After reading the recipe, the agent failed to gather any ingredients or perform any cooking actions, instead wandering between rooms and manipulating containers pointlessly.",
+    "missing_prerequisites": [
+      "No ingredients have been taken (banana, white onion, pork chop)",
+      "No tools have been taken (knife)",
+      "No cooking appliances have been used (stove, oven, BBQ)",
+      "No food preparation actions have been performed (chop, dice, slice, grill, roast)"
+    ],
+    "unexplored_frontiers": [
+      "Take the knife from the kitchen table",
+      "Take ingredients from the fridge (pork chop, white onion)",
+      "Take ingredients from the counter (purple potato, yellow potato - though not in recipe)",
+      "Use the stove for cooking actions",
+      "Use the BBQ in the backyard (was closed, never opened)",
+      "Examine the BBQ to see if it can be used for grilling"
+    ],
+    "next_recovery_focus": "Return to the kitchen, take the knife from the table, take the pork chop and white onion from the fridge, then follow the recipe directions in order: chop the banana, grill the banana, dice the white onion, roast the white onion, slice the pork chop, roast the pork chop, then prepare the meal.",
+    "wasteful_repeats": [
+      "Repeatedly inserting cookbook into containers and taking it back out (3 times)",
+      "Repeatedly moving between kitchen, backyard, and shed without purpose (multiple cycles)",
+      "Opening and closing the toolbox repeatedly (steps 28-29)"
+    ]
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "success": false,
+    "final_score": 3,
+    "useful_actions": [
+      "go east",
+      "examine cookbook",
+      "open fridge",
+      "open frosted-glass door",
+      "take pork chop from fridge",
+      "open oven",
+      "take red potato from counter",
+      "examine cookbook",
+      "examine fridge",
+      "take knife from table",
+      "chop red potato with knife",
+      "cook red potato with stove"
+    ],
+    "failed_actions": [],
+    "reflection": "Navigate from start to kitchen, read cookbook for recipe, gather all required ingredients, then follow preparation steps in order, and finally prepare the meal.",
+    "reusable_strategy": "Upon starting, systematically explore all accessible rooms until you find the kitchen. Once in the kitchen, immediately examine the cookbook to learn the recipe. Then, gather all listed ingredients from visible containers and surfaces. After obtaining all ingredients, perform the preparation actions in the exact order specified by the recipe. Use the correct tool for cutting actions and the correct appliance for cooking actions. If an ingredient is missing, search all containers and surfaces in the kitchen. Do not cook an ingredient with the wrong appliance as this may cause failure.",
+    "failure_modes": [
+      "Cooking an ingredient with the wrong appliance can cause immediate loss.",
+      "Performing preparation steps out of the order specified in the recipe.",
+      "Attempting to cook an ingredient before it has been properly prepared.",
+      "Missing a required ingredient that is not immediately visible.",
+      "Getting stuck in a no-progress loop by repeatedly examining objects without advancing the recipe."
+    ],
+    "retrieval_keywords": [
+      "complex_cooking",
+      "recipe_following",
+      "ingredient_gathering",
+      "kitchen_exploration",
+      "cookbook_examination",
+      "chopping_with_knife",
+      "grilling_vs_frying",
+      "preparation_order"
+    ],
+    "failure_point": "Step 14: cooked red potato with stove instead of grilling it as per recipe directions.",
+    "likely_cause": "The agent did not distinguish between 'cook with stove' (which fries) and 'cook with oven' (which grills/roasts). The recipe explicitly said 'grill the red potato' but the agent used the stove, which fried it and caused immediate loss.",
+    "repair_strategy": "When the recipe specifies a cooking method (grill, roast, fry), match the appliance exactly: use 'cook X with oven' for grilling/roasting, and 'cook X with stove' for frying. Always re-read the recipe before cooking to confirm the correct method and appliance.",
+    "avoid": [
+      "Do not use 'cook X with stove' when the recipe says 'grill' or 'roast'.",
+      "Do not cook an ingredient before it has been properly prepared (chopped/sliced) as per recipe order.",
+      "Do not skip steps or change the order of preparation actions."
+    ],
+    "waste_steps": [
+      "Step 8: opening oven (no progress, score unchanged)",
+      "Step 10: re-examining cookbook (already read, no new info)",
+      "Step 11: examining fridge (already open, no new info)"
+    ],
+    "completed_phases": [
+      "Navigated from start to kitchen",
+      "Read cookbook to learn recipe",
+      "Obtained pork chop from fridge",
+      "Obtained red potato from counter",
+      "Obtained knife from table",
+      "Chopped red potato with knife"
+    ],
+    "current_failure_stage": "Cooking the red potato: used stove instead of oven as required by recipe, causing immediate loss.",
+    "missing_prerequisites": [
+      "Red apple not yet obtained (required ingredient)",
+      "Pork chop not yet prepared (needs slicing then roasting)",
+      "Red potato not yet grilled (needs oven, not stove)",
+      "Red apple not yet sliced or roasted"
+    ],
+    "unexplored_frontiers": [
+      "Search for red apple (not visible in kitchen; may be in fridge, another room, or container)",
+      "Examine all containers and surfaces in kitchen for red apple",
+      "Explore rooms beyond kitchen (east, south, north) for missing ingredient",
+      "Use 'slice' action on red apple once found",
+      "Use 'roast' action on red apple with oven",
+      "Use 'slice' action on pork chop with knife",
+      "Use 'roast' action on pork chop with oven",
+      "Use 'prepare meal' action after all steps completed"
+    ],
+    "next_recovery_focus": "Search for the missing red apple by examining all containers and exploring adjacent rooms, as it is a required ingredient not yet found in the kitchen.",
+    "wasteful_repeats": [
+      "Re-examining cookbook after already reading it (step 10)",
+      "Examining fridge after already opening it (step 11)",
+      "Opening oven without using it for cooking (step 8)"
+    ]
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "success": false,
+    "final_score": 1,
+    "useful_actions": [
+      "open oven",
+      "open plain door",
+      "examine cookbook",
+      "open sliding patio door",
+      "go east",
+      "open wooden door",
+      "go north",
+      "open toolbox",
+      "examine toolbox",
+      "go south",
+      "go north",
+      "eat orange bell pepper"
+    ],
+    "failed_actions": [],
+    "reflection": "The agent needed to cook a meal by following a recipe from a cookbook in the kitchen. The agent found the kitchen, read the recipe, obtained one ingredient from the fridge, but then failed to follow the recipe steps and instead explored irrelevant areas and eventually ate the raw ingredient, losing the game with a score of 1 out of 11.",
+    "reusable_strategy": "When the objective is to cook a meal, first locate the kitchen and read the cookbook to get the recipe. The recipe lists required ingredients and a sequence of preparation steps. After reading the recipe, gather all listed ingredients from containers before attempting any cooking actions. Then execute the recipe steps in the exact order given using the appropriate tools and appliances. Do not deviate to explore other rooms until the cooking task is complete. If an ingredient is missing, check all containers in the kitchen and then search adjacent rooms systematically. Never eat raw ingredients as that ends the game prematurely.",
+    "failure_modes": [
+      "Eating a raw ingredient instead of cooking it according to the recipe",
+      "Exploring irrelevant areas instead of focusing on the cooking task",
+      "Failing to gather all required ingredients before starting preparation",
+      "Not using the knife to chop/slice ingredients as directed by the recipe",
+      "Not using the stove/oven/BBQ to grill/roast ingredients as directed",
+      "Getting distracted by containers that are irrelevant to the cooking task"
+    ],
+    "retrieval_keywords": [
+      "cooking task",
+      "recipe following",
+      "kitchen exploration",
+      "ingredient gathering",
+      "food preparation sequence",
+      "chop slice grill roast",
+      "avoid eating raw food",
+      "cookbook reading"
+    ],
+    "failure_point": "After obtaining the orange bell pepper (step 18), the agent abandoned the recipe and explored the backyard and shed instead of chopping and grilling the pepper as the recipe directed. The final fatal action was eating the raw orange bell pepper (step 30).",
+    "likely_cause": "The agent did not internalize the recipe steps after reading the cookbook. It treated ingredient acquisition as the goal rather than as a prerequisite for the cooking sequence. It also lacked a systematic plan to execute the recipe steps in order, instead wandering to explore new areas and containers.",
+    "repair_strategy": "After reading the cookbook, immediately create a step-by-step plan from the recipe directions. Execute each step in order: first gather all ingredients, then for each ingredient perform the required actions (chop/slice then grill/roast). Use the knife for chopping/slicing and the stove/oven/BBQ for cooking. Only explore other rooms if an ingredient is confirmed missing from the kitchen. Never eat raw ingredients.",
+    "avoid": [
+      "Do not eat any ingredient before it has been fully prepared according to the recipe",
+      "Do not explore non-kitchen areas until all recipe steps are complete or you have confirmed ingredients are missing",
+      "Do not open or examine containers (like toolboxes) that are clearly unrelated to cooking",
+      "Do not wander between rooms repeatedly without making progress on the recipe"
+    ],
+    "waste_steps": [
+      "go north (step 7) - moved to livingroom unnecessarily",
+      "go south (step 8) - returned to corridor",
+      "go east (step 9) - entered bathroom",
+      "look (steps 10-12) - repeated look in bathroom with no new information",
+      "go west (step 13) - returned to corridor",
+      "go north (step 14) - returned to livingroom",
+      "go east (step 15) - finally entered kitchen after detour",
+      "open oven (step 19) - opened oven without purpose"
+    ],
+    "completed_phases": [
+      "Located the kitchen",
+      "Read the cookbook to obtain the recipe",
+      "Opened the fridge to reveal ingredients",
+      "Obtained one ingredient: orange bell pepper"
+    ],
+    "current_failure_stage": "Failed to execute any recipe preparation steps after obtaining the first ingredient; instead explored irrelevant areas and ate the raw ingredient.",
+    "missing_prerequisites": [
+      "Yellow bell pepper not obtained",
+      "Yellow potato not obtained",
+      "Orange bell pepper not chopped",
+      "Orange bell pepper not grilled",
+      "Yellow bell pepper not sliced",
+      "Yellow bell pepper not grilled",
+      "Yellow potato not chopped",
+      "Yellow potato not roasted"
+    ],
+    "unexplored_frontiers": [
+      "Take yellow bell pepper from fridge (was visible in fridge)",
+      "Take yellow potato from counter (was visible on counter)",
+      "Take knife from counter (needed for chopping/slicing)",
+      "Use knife to chop orange bell pepper",
+      "Use stove/oven/BBQ to grill orange bell pepper",
+      "Use knife to slice yellow bell pepper",
+      "Use stove/oven/BBQ to grill yellow bell pepper",
+      "Use knife to chop yellow potato"
+    ],
+    "next_recovery_focus": "In a similar cooking task, after reading the cookbook and obtaining the first ingredient, immediately take the knife and any remaining ingredients, then execute the recipe steps in order: chop the ingredient, then cook it, repeating for each ingredient before finally preparing the meal.",
+    "wasteful_repeats": [
+      "Repeated 'look' command 3 times in bathroom (steps 10-12) with no change in state",
+      "Repeated travel between backyard and shed (steps 28-29) with no progress"
+    ]
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "success": false,
+    "final_score": 1,
+    "useful_actions": [
+      "go west",
+      "go east",
+      "open screen door",
+      "examine cookbook",
+      "take block of cheese from fridge",
+      "go east",
+      "go west",
+      "go north",
+      "go south",
+      "cook block of cheese with oven",
+      "cook block of cheese with stove",
+      "cook yellow bell pepper with oven"
+    ],
+    "failed_actions": [],
+    "reflection": "Cooking task: read cookbook for recipe, gather listed ingredients, perform required preparation actions in correct order, then prepare meal. Score 1/11, failed by cooking wrong items and not following recipe steps.",
+    "reusable_strategy": "First, read the cookbook to get the exact recipe. Then, systematically search all accessible rooms for each required ingredient. Only collect ingredients that match the recipe; ignore non-recipe items. For each ingredient, perform the exact preparation action specified in the order given. Use the correct tool before cooking. Do not cook items that are not in the recipe. After all preparations, use 'prepare meal' command.",
+    "failure_modes": [
+      "Collected and cooked non-recipe items wasting turns and ingredients",
+      "Applied cooking actions instead of recipe-specified actions",
+      "Failed to locate all required ingredients",
+      "Used wrong cooking appliance instead of following recipe directions",
+      "Did not acquire or use the knife for dicing/slicing steps"
+    ],
+    "retrieval_keywords": [
+      "cooking task",
+      "recipe following",
+      "ingredient gathering",
+      "preparation actions",
+      "dice slice fry grill",
+      "tool prerequisite knife",
+      "non-recipe item waste",
+      "prepare meal command"
+    ],
+    "failure_point": "After obtaining yellow bell pepper (score +1), agent wasted turns collecting and cooking non-recipe block of cheese, then roasted yellow bell pepper instead of slicing and grilling it per recipe. Never found white onion or purple potato.",
+    "likely_cause": "Agent did not internalize the recipe from the cookbook; treated all visible food items as valid targets and applied generic cooking actions (roast, burn) instead of recipe-specific preparation steps (dice, slice, fry, grill). Also failed to explore for missing ingredients.",
+    "repair_strategy": "After reading recipe, immediately cross-reference required ingredients against what's visible. Only collect matching items. For each ingredient, execute the exact verb from the recipe (dice/slice then fry/grill) using the knife first. If ingredients are missing, systematically explore all rooms (including pantry, backyard, barn) before cooking anything.",
+    "avoid": [
+      "Do not collect or cook items not listed in the recipe",
+      "Do not use oven/stove unless recipe specifies roasting or baking",
+      "Do not skip acquiring the knife before dicing/slicing",
+      "Do not apply cooking actions before performing required preparation (dice/slice first)",
+      "Do not waste turns moving between rooms without purpose"
+    ],
+    "waste_steps": [
+      "Step 15: took block of cheese (not in recipe)",
+      "Step 16: went east to backyard (no recipe items there)",
+      "Step 17-19: pointless room traversal loop",
+      "Step 20-21: cooked cheese with oven and stove (not in recipe)",
+      "Step 22: roasted yellow bell pepper instead of slicing then grilling"
+    ],
+    "completed_phases": [
+      "Read cookbook to discover recipe requirements",
+      "Opened fridge and identified available ingredients",
+      "Obtained yellow bell pepper (score +1)"
+    ],
+    "current_failure_stage": "Failed to locate white onion and purple potato, and applied wrong preparation actions to yellow bell pepper instead of slicing then grilling it.",
+    "missing_prerequisites": [
+      "White onion not found in any explored room",
+      "Purple potato not found (only yellow potato was present)",
+      "Knife not taken from counter for dicing/slicing",
+      "Recipe preparation steps not executed in correct order"
+    ],
+    "unexplored_frontiers": [
+      "Barn door in backyard (was closed, never opened)",
+      "Shelf in pantry (was empty but could be used)",
+      "West exit from livingroom (never explored)",
+      "BBQ in backyard (never examined or used)",
+      "Stove in kitchen (never examined for burners)"
+    ],
+    "next_recovery_focus": "Re-read cookbook to confirm exact recipe, then systematically search all rooms for white onion and purple potato before collecting anything.",
+    "wasteful_repeats": [
+      "Re-examined cookbook 3 times without acting on its content",
+      "Repeated room traversal between kitchen, livingroom, backyard without purpose",
+      "Cooked non-recipe items (cheese) wasting turns and ingredients"
+    ]
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "success": false,
+    "final_score": 2,
+    "useful_actions": [
+      "look",
+      "look",
+      "look",
+      "go south",
+      "examine cookbook",
+      "open fridge",
+      "open oven",
+      "take carrot from fridge",
+      "take yellow potato from counter",
+      "open plain door",
+      "open sliding patio door",
+      "examine cookbook"
+    ],
+    "failed_actions": [],
+    "reflection": "In a cooking task, the agent must find and read a cookbook to learn the recipe, then gather all listed ingredients and follow the preparation steps in the correct order using the appropriate tools and appliances. The final step is to 'prepare meal' to complete the dish.",
+    "reusable_strategy": "1. Immediately locate the kitchen by exploring from the starting area; the kitchen is the central hub for cooking tasks. 2. Once in the kitchen, systematically examine all visible objects to find the cookbook and all ingredients. 3. Read the cookbook thoroughly to get the exact recipe steps and required ingredients. 4. Open the fridge and any other containers to reveal hidden ingredients. 5. Collect all ingredients into inventory before starting any preparation. 6. For each ingredient, follow the recipe's specific verb using the knife if required, then apply the correct cooking method. 7. After all ingredients are processed, use the 'prepare meal' command to finish. 8. If a required ingredient is not immediately visible, search all containers and surfaces thoroughly.",
+    "failure_modes": [
+      "Failing to find all required ingredients before attempting preparation steps.",
+      "Performing preparation steps out of order or without the required tool.",
+      "Getting stuck in exploration loops without returning to the kitchen to execute the recipe.",
+      "Not re-reading the cookbook after collecting ingredients to confirm the exact sequence of actions.",
+      "Attempting to cook or prepare ingredients without first slicing/chopping/dicing them as specified."
+    ],
+    "retrieval_keywords": [
+      "cooking task",
+      "recipe execution",
+      "kitchen exploration",
+      "ingredient gathering",
+      "cookbook reading",
+      "preparation steps",
+      "slice fry chop dice roast",
+      "tool prerequisite knife"
+    ],
+    "failure_point": "After collecting the yellow potato and carrot (score 2), the agent opened doors and re-read the cookbook but never attempted to find the missing 'red potato' ingredient, nor did it start any preparation steps (slice, fry, chop, etc.) or use the knife.",
+    "likely_cause": "The agent did not systematically search for all ingredients. The recipe required 'red potato' which was never found. The agent also failed to recognize that the knife on the table is a prerequisite tool for slicing, chopping, and dicing. The agent wasted steps on irrelevant door opening and repeated cookbook reading instead of progressing the recipe.",
+    "repair_strategy": "After collecting visible ingredients, systematically search every container and surface in the kitchen (fridge, counter, oven, table, any drawers or cabinets) for the missing ingredient. If not found, explore adjacent rooms (pantry, storage) that might contain it. Once all ingredients are in inventory, take the knife, then follow the recipe steps in exact order: slice yellow potato, fry yellow potato, chop carrot, fry carrot, dice red potato, roast red potato, prepare meal.",
+    "avoid": [
+      "Do not open doors or explore non-kitchen areas until all ingredients are found and the recipe is complete.",
+      "Do not re-read the cookbook repeatedly without taking action on the information.",
+      "Do not attempt to cook ingredients without first performing the required cutting action (slice/chop/dice).",
+      "Do not assume all ingredients are visible; always open containers (fridge, oven, cabinets)."
+    ],
+    "waste_steps": [
+      "Repeated 'look' actions in the corridor (steps 12-14, 19-21) that produced no new information.",
+      "Opening 'plain door' and 'sliding patio door' (steps 28-29) which did not advance the cooking goal.",
+      "Re-reading the cookbook (step 30) without having found all ingredients or started preparation."
+    ],
+    "completed_phases": [
+      "Located the kitchen (step 22).",
+      "Read the cookbook to learn the recipe (step 23).",
+      "Opened fridge to reveal carrot (step 24).",
+      "Collected carrot from fridge (step 26, score +1).",
+      "Collected yellow potato from counter (step 27, score +2)."
+    ],
+    "current_failure_stage": "Collected 2 of 3 required ingredients but never found the red potato, and never started any preparation steps or used the knife.",
+    "missing_prerequisites": [
+      "Red potato ingredient not found.",
+      "Knife not taken from table (required for slicing, chopping, dicing).",
+      "No preparation steps executed (slice, fry, chop, dice, roast).",
+      "No 'prepare meal' command issued."
+    ],
+    "unexplored_frontiers": [
+      "Examine counter more thoroughly (may contain red potato or other items).",
+      "Examine stove and oven for hidden compartments or additional ingredients.",
+      "Search for drawers or cabinets in the kitchen (not mentioned but possible).",
+      "Explore rooms beyond the kitchen (north from kitchen) that might contain a pantry or storage with the red potato.",
+      "Take the knife from the table."
+    ],
+    "next_recovery_focus": "Systematically search every container and surface in the kitchen for the missing red potato; if not found, explore the room north of the kitchen as a potential pantry or storage area.",
+    "wasteful_repeats": [
+      "Repeated 'look' in corridor (steps 12-14, 19-21) with no state change.",
+      "Opening doors (plain door, sliding patio door) that did not reveal new ingredients or advance the recipe.",
+      "Re-reading cookbook (step 30) without having found all ingredients or taken the knife."
+    ]
+  }
+]

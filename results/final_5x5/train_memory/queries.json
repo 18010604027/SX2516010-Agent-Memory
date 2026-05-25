@@ -1,0 +1,362 @@
+[
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go west",
+    "observation": "-= Backyard =- Well, here we are in a backyard. You decide to just list off a complete list of everything you see in the room, because hey, why not? Oh, great. Here's a patio chair. The patio chair is stylish. But there isn't a thing on it. You can see a patio",
+    "inventory": "You are carrying: a cookbook.",
+    "outcome": "-= Kitchen =- You've entered a kitchen. You can see an opened fridge in the corner. The fridge contains a raw pork chop and a white onion. You see an oven. What a letdown! The oven is empty! You can see a table. Why don't you take a picture of it, it'll last l",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "insert cookbook into oven",
+    "observation": "-= Kitchen =- You've entered a kitchen. You can see an opened fridge in the corner. The fridge contains a raw pork chop and a white onion. You see an oven. What a letdown! The oven is empty! You can see a table. Why don't you take a picture of it, it'll last l",
+    "inventory": "You are carrying: a cookbook.",
+    "outcome": "You put the cookbook into the oven. > -= Kitchen =-0/25",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "examine cookbook",
+    "observation": "You put the cookbook into the oven. > -= Kitchen =-0/25",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: banana white onion pork chop Directions: chop the banana gril",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go east",
+    "observation": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: banana white onion pork chop Directions: chop the banana gril",
+    "inventory": "You are carrying nothing.",
+    "outcome": "-= Backyard =- Well, here we are in a backyard. You decide to just list off a complete list of everything you see in the room, because hey, why not? Oh, great. Here's a patio chair. The patio chair is stylish. But there isn't a thing on it. You can see a patio",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go north",
+    "observation": "-= Backyard =- Well, here we are in a backyard. You decide to just list off a complete list of everything you see in the room, because hey, why not? Oh, great. Here's a patio chair. The patio chair is stylish. But there isn't a thing on it. You can see a patio",
+    "inventory": "You are carrying nothing.",
+    "outcome": "-= Shed =- You're now in a shed. You see a toolbox. Hmmm... what else, what else? The toolbox is empty! What a waste of a day! You scan the room for a workbench, and you find a workbench. The workbench is wooden. But there isn't a thing on it. What, you think ",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "close toolbox",
+    "observation": "-= Shed =- You're now in a shed. You see a toolbox. Hmmm... what else, what else? The toolbox is empty! What a waste of a day! You scan the room for a workbench, and you find a workbench. The workbench is wooden. But there isn't a thing on it. What, you think ",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You close the toolbox. > -= Shed =-0/29",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open toolbox",
+    "observation": "You close the toolbox. > -= Shed =-0/29",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You open the toolbox. > -= Shed =-0/30",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "close wooden door",
+    "observation": "You open the toolbox. > -= Shed =-0/30",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You close wooden door. > -= Shed =-0/31",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "take pork chop from fridge",
+    "observation": "You open frosted-glass door. > -= Kitchen =-0/7",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You take the pork chop from the fridge. Your score has just gone up by one point. > -= Kitchen =-1/8",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open oven",
+    "observation": "You take the pork chop from the fridge. Your score has just gone up by one point. > -= Kitchen =-1/8",
+    "inventory": "You are carrying: a raw pork chop.",
+    "outcome": "You open the oven. > -= Kitchen =-1/9",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "take red potato from counter",
+    "observation": "You open the oven. > -= Kitchen =-1/9",
+    "inventory": "You are carrying: a raw pork chop.",
+    "outcome": "You take the red potato from the counter. Your score has just gone up by one point. > -= Kitchen =-2/10",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "examine cookbook",
+    "observation": "You take the red potato from the counter. Your score has just gone up by one point. > -= Kitchen =-2/10",
+    "inventory": "You are carrying: a raw red potato and a raw pork chop.",
+    "outcome": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: red potato red apple pork chop Directions: chop the red potat",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "examine fridge",
+    "observation": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: red potato red apple pork chop Directions: chop the red potat",
+    "inventory": "You are carrying: a raw red potato and a raw pork chop.",
+    "outcome": "The fridge looks imposing. It is open. > -= Kitchen =-2/12",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "take knife from table",
+    "observation": "The fridge looks imposing. It is open. > -= Kitchen =-2/12",
+    "inventory": "You are carrying: a raw red potato and a raw pork chop.",
+    "outcome": "You take the knife from the table. > -= Kitchen =-2/13",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "chop red potato with knife",
+    "observation": "You take the knife from the table. > -= Kitchen =-2/13",
+    "inventory": "You are carrying: a knife, a raw red potato and a raw pork chop.",
+    "outcome": "You chop the red potato. Your score has just gone up by one point. > -= Kitchen =-3/14",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "cook red potato with stove",
+    "observation": "You chop the red potato. Your score has just gone up by one point. > -= Kitchen =-3/14",
+    "inventory": "You are carrying: a knife, a chopped raw red potato and a raw pork chop.",
+    "outcome": "You fried the red potato. *** You lost! *** You scored 3 out of a possible 11, in 14 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? > -= Kitchen =-3/14",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go east",
+    "observation": "You open sliding patio door. > -= Kitchen =-1/23",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "-= Backyard =- You are in a backyard. A typical kind of place. You start to take note of what's in the room. You make out a patio chair. The patio chair is stylish. Looks like someone's already been here and taken everything off it, though. What, you think eve",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open wooden door",
+    "observation": "-= Backyard =- You are in a backyard. A typical kind of place. You start to take note of what's in the room. You make out a patio chair. The patio chair is stylish. Looks like someone's already been here and taken everything off it, though. What, you think eve",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "You open wooden door. > -= Backyard =-1/25",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go north",
+    "observation": "You open wooden door. > -= Backyard =-1/25",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "-= Shed =- You are in a shed. An usual kind of place. A closed metallic looking toolbox is in the room. You can make out a workbench. The workbench is wooden. But oh no! there's nothing on this piece of garbage. There is an open wooden door leading south. > -=",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open toolbox",
+    "observation": "-= Shed =- You are in a shed. An usual kind of place. A closed metallic looking toolbox is in the room. You can make out a workbench. The workbench is wooden. But oh no! there's nothing on this piece of garbage. There is an open wooden door leading south. > -=",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "You open the toolbox. > -= Shed =-1/27",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "examine toolbox",
+    "observation": "You open the toolbox. > -= Shed =-1/27",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "The toolbox looks robust. It is open. > -= Shed =-1/28",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go south",
+    "observation": "The toolbox looks robust. It is open. > -= Shed =-1/28",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "-= Backyard =- You are in a backyard. A typical kind of place. You start to take note of what's in the room. You make out a patio chair. The patio chair is stylish. Looks like someone's already been here and taken everything off it, though. What, you think eve",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go north",
+    "observation": "-= Backyard =- You are in a backyard. A typical kind of place. You start to take note of what's in the room. You make out a patio chair. The patio chair is stylish. Looks like someone's already been here and taken everything off it, though. What, you think eve",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "-= Shed =- You are in a shed. An usual kind of place. An open metallic looking toolbox is in the room. The toolbox is empty, what a horrible day! You can make out a workbench. The workbench is wooden. But oh no! there's nothing on this piece of garbage. There ",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "eat orange bell pepper",
+    "observation": "-= Shed =- You are in a shed. An usual kind of place. An open metallic looking toolbox is in the room. The toolbox is empty, what a horrible day! You can make out a workbench. The workbench is wooden. But oh no! there's nothing on this piece of garbage. There ",
+    "inventory": "You are carrying: an orange bell pepper.",
+    "outcome": "You eat the orange bell pepper. Not bad. *** You lost! *** You scored 1 out of a possible 11, in 30 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? > -= Shed =-1/30",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "take block of cheese from fridge",
+    "observation": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: white onion yellow bell pepper purple potato Directions: dice",
+    "inventory": "You are carrying: a raw yellow potato and a yellow bell pepper.",
+    "outcome": "You take the block of cheese from the fridge. > -= Kitchen =-1/16",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go east",
+    "observation": "You take the block of cheese from the fridge. > -= Kitchen =-1/16",
+    "inventory": "You are carrying: a block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "-= Backyard =- You are in a backyard. A normal kind of place. You can see a patio table. Unfortunately, there isn't a thing on it. Hm. Oh well You can make out a patio chair. The patio chair is stylish. But the thing hasn't got anything on it. Hm. Oh well You ",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go west",
+    "observation": "-= Backyard =- You are in a backyard. A normal kind of place. You can see a patio table. Unfortunately, there isn't a thing on it. Hm. Oh well You can make out a patio chair. The patio chair is stylish. But the thing hasn't got anything on it. Hm. Oh well You ",
+    "inventory": "You are carrying: a block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "-= Kitchen =- Ah, the kitchen. This is some kind of kitchen, really great typical vibes in this place, a wonderful typical atmosphere. And now, well, you're in it. You see a fridge. The fridge is empty! What a waste of a day! You make out an oven. Huh, weird. ",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go north",
+    "observation": "-= Kitchen =- Ah, the kitchen. This is some kind of kitchen, really great typical vibes in this place, a wonderful typical atmosphere. And now, well, you're in it. You see a fridge. The fridge is empty! What a waste of a day! You make out an oven. Huh, weird. ",
+    "inventory": "You are carrying: a block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "-= Livingroom =- You arrive in a livingroom. A typical kind of place. Okay, just remember what you're here to do, and everything will go great. Hey, want to see a sofa? Look over there, a sofa. But oh no! there's nothing on this piece of trash. You move on, cl",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "go south",
+    "observation": "-= Livingroom =- You arrive in a livingroom. A typical kind of place. Okay, just remember what you're here to do, and everything will go great. Hey, want to see a sofa? Look over there, a sofa. But oh no! there's nothing on this piece of trash. You move on, cl",
+    "inventory": "You are carrying: a block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "-= Kitchen =- Ah, the kitchen. This is some kind of kitchen, really great typical vibes in this place, a wonderful typical atmosphere. And now, well, you're in it. You see a fridge. The fridge is empty! What a waste of a day! You make out an oven. Huh, weird. ",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "cook block of cheese with oven",
+    "observation": "-= Kitchen =- Ah, the kitchen. This is some kind of kitchen, really great typical vibes in this place, a wonderful typical atmosphere. And now, well, you're in it. You see a fridge. The fridge is empty! What a waste of a day! You make out an oven. Huh, weird. ",
+    "inventory": "You are carrying: a block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "You roasted the block of cheese. > -= Kitchen =-1/21",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "cook block of cheese with stove",
+    "observation": "You roasted the block of cheese. > -= Kitchen =-1/21",
+    "inventory": "You are carrying: a roasted block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "You burned the block of cheese! > -= Kitchen =-1/22",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "cook yellow bell pepper with oven",
+    "observation": "You burned the block of cheese! > -= Kitchen =-1/22",
+    "inventory": "You are carrying: a burned block of cheese, a raw yellow potato and a yellow bell pepper.",
+    "outcome": "You roasted the yellow bell pepper. *** You lost! *** You scored 1 out of a possible 11, in 22 turns. Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command? > -= Kitchen =-1/22",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "examine cookbook",
+    "observation": "-= Kitchen =- You are in a kitchen. An ordinary one. I guess you better just go and list everything you see here. Hey, want to see a fridge? Look over there, a fridge. You make out an oven. You see a gleam over in a corner, where you can see a table. On the ta",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: yellow potato carrot red potato Directions: slice the yellow ",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open fridge",
+    "observation": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: yellow potato carrot red potato Directions: slice the yellow ",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You open the fridge, revealing a carrot. > -= Kitchen =-0/25",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open oven",
+    "observation": "You open the fridge, revealing a carrot. > -= Kitchen =-0/25",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You open the oven. > -= Kitchen =-0/26",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "take carrot from fridge",
+    "observation": "You open the oven. > -= Kitchen =-0/26",
+    "inventory": "You are carrying nothing.",
+    "outcome": "You take the carrot from the fridge. Your score has just gone up by one point. > -= Kitchen =-1/27",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "take yellow potato from counter",
+    "observation": "You take the carrot from the fridge. Your score has just gone up by one point. > -= Kitchen =-1/27",
+    "inventory": "You are carrying: a carrot.",
+    "outcome": "You take the yellow potato from the counter. Your score has just gone up by one point. > -= Kitchen =-2/28",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open plain door",
+    "observation": "You take the yellow potato from the counter. Your score has just gone up by one point. > -= Kitchen =-2/28",
+    "inventory": "You are carrying: a raw yellow potato and a carrot.",
+    "outcome": "You open plain door. > -= Kitchen =-2/29",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "open sliding patio door",
+    "observation": "You open plain door. > -= Kitchen =-2/29",
+    "inventory": "You are carrying: a raw yellow potato and a carrot.",
+    "outcome": "You open sliding patio door. > -= Kitchen =-2/30",
+    "valid": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "objective": "You are hungry! Let's cook a delicious meal. Check the cookbook in the kitchen for the recipe. Once done, enjoy your meal!",
+    "action": "examine cookbook",
+    "observation": "You open sliding patio door. > -= Kitchen =-2/30",
+    "inventory": "You are carrying: a raw yellow potato and a carrot.",
+    "outcome": "You open the copy of \"Cooking: A Modern Approach (3rd Ed.)\" and start reading: Recipe #1 --------- Gather all following ingredients and follow the directions to prepare this tasty meal. Ingredients: yellow potato carrot red potato Directions: slice the yellow ",
+    "valid": true
+  }
+]

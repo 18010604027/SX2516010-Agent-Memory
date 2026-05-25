@@ -1,0 +1,66 @@
+[
+  {
+    "pattern": "Recipe-driven cooking tasks require strict adherence to a multi-step procedure with tool prerequisites.",
+    "suggestion": "Always take the required tool into inventory before starting any preparation steps, because the recipe verbs will fail without it, wasting actions and stalling progress.",
+    "lesson": "Always take the required tool into inventory before starting any preparation steps, because the recipe verbs will fail without it, wasting actions and stalling progress.",
+    "failure_risk": "Attempting to cook or prepare ingredients without first obtaining the knife will result in invalid actions or no state change, wasting the action budget.",
+    "preconditions": [
+      "Cookbook has been read and recipe steps are known.",
+      "All ingredients are in inventory or accessible."
+    ],
+    "waste_patterns": [
+      "Repeatedly examining the cookbook without acting on its instructions.",
+      "Opening irrelevant doors or containers that do not contain ingredients.",
+      "Performing cooking actions (fry, roast) before the required cutting step."
+    ],
+    "scope": "Applicable to any cooking task where a recipe specifies sequential preparation steps with tool dependencies.",
+    "retrieval_keywords": [
+      "tool prerequisite",
+      "knife required",
+      "preparation order",
+      "slice chop dice before cooking",
+      "recipe step sequence"
+    ],
+    "avoid": [
+      "Do not attempt to fry or roast an ingredient before slicing, chopping, or dicing it as specified.",
+      "Do not skip the 'prepare meal' final step after all ingredients are processed."
+    ],
+    "score": 1,
+    "positive_evidence": [],
+    "negative_evidence": [
+      "data/complex_cooking_20/train/game_04.z8"
+    ]
+  },
+  {
+    "pattern": "Incomplete ingredient discovery blocks all recipe progress.",
+    "suggestion": "After collecting all visible ingredients, systematically open every container and examine every surface in the kitchen before exploring other rooms, because the missing ingredient is almost always hidden in a container or on a surface that was not fully examined.",
+    "lesson": "After collecting all visible ingredients, systematically open every container and examine every surface in the kitchen before exploring other rooms, because the missing ingredient is almost always hidden in a container or on a surface that was not fully examined.",
+    "failure_risk": "Assuming all ingredients are visible leads to premature exploration of irrelevant areas, wasting steps and potentially missing the critical ingredient needed to complete the recipe.",
+    "preconditions": [
+      "Kitchen has been located.",
+      "At least one ingredient is visible but the recipe lists more."
+    ],
+    "waste_patterns": [
+      "Opening doors to other rooms before exhausting kitchen search.",
+      "Re-examining the cookbook without having found all ingredients.",
+      "Repeating 'look' in the same room without interacting with objects."
+    ],
+    "scope": "Applicable to any task where ingredients or items are hidden inside containers or on surfaces that require explicit examination or opening.",
+    "retrieval_keywords": [
+      "hidden ingredient",
+      "container search",
+      "systematic exploration",
+      "fridge oven cabinet",
+      "examine all surfaces"
+    ],
+    "avoid": [
+      "Do not leave the kitchen until every container has been opened and every surface examined.",
+      "Do not assume a room is fully explored after one 'look' command; interact with each object individually."
+    ],
+    "score": 1,
+    "positive_evidence": [],
+    "negative_evidence": [
+      "data/complex_cooking_20/train/game_04.z8"
+    ]
+  }
+]

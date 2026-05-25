@@ -1,0 +1,15 @@
+.secrets/
+.env
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+*.z8
+*.ni
+*.sqlite
+*.db
+real_runs/
+runs/
+memory_data/

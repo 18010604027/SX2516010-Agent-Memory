@@ -1,0 +1,35 @@
+FINAL_5X5_TRAIN
+data/complex_cooking_20/train/game_00.z8: success=False score=0 steps=30 invalid=0 memory_hits=0 error=None
+data/complex_cooking_20/train/game_01.z8: success=False score=3 steps=14 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/train/game_02.z8: success=False score=1 steps=30 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/train/game_03.z8: success=False score=1 steps=22 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/train/game_04.z8: success=False score=2 steps=30 invalid=0 memory_hits=3 error=None
+wrote real_runs/final_5x5/train_magmem.jsonl
+FINAL_5X5_TEST_REACT
+data/complex_cooking_20/test/game_00.z8: success=False score=2 steps=30 invalid=0 memory_hits=0 error=None
+data/complex_cooking_20/test/game_01.z8: success=False score=2 steps=30 invalid=0 memory_hits=0 error=None
+data/complex_cooking_20/test/game_02.z8: success=False score=0 steps=30 invalid=0 memory_hits=0 error=None
+data/complex_cooking_20/test/game_03.z8: success=False score=7 steps=15 invalid=0 memory_hits=0 error=None
+data/complex_cooking_20/test/game_04.z8: success=False score=3 steps=30 invalid=0 memory_hits=0 error=None
+wrote real_runs/final_5x5/test_react.jsonl
+FINAL_5X5_TEST_MAGMEM
+data/complex_cooking_20/test/game_00.z8: success=False score=6 steps=30 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/test/game_01.z8: success=False score=6 steps=30 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/test/game_02.z8: success=False score=0 steps=30 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/test/game_03.z8: success=False score=5 steps=11 invalid=0 memory_hits=3 error=None
+data/complex_cooking_20/test/game_04.z8: success=False score=2 steps=17 invalid=0 memory_hits=3 error=None
+wrote real_runs/final_5x5/test_magmem.jsonl
+FINAL_5X5_SUMMARY
+metric                   |        NOMEM |          MEM |        delta
+---------------------------------------------------------------------
+games                    |            5 |            5 |           +0
+avg_score                |          2.8 |          3.8 |       +1.000
+total_score              |           14 |           19 |           +5
+success_rate             |          0.0 |          0.0 |       +0.000
+avg_invalid              |          0.0 |          0.0 |       +0.000
+avg_steps                |         27.0 |         23.6 |       -3.400
+avg_redundant_repeats    |         14.6 |          8.8 |       -5.800
+avg_steps_to_first_score |         4.75 |          5.0 |       +0.250
+avg_memory_hits          |          0.0 |          3.0 |       +3.000
+
+Note: higher avg_score/total_score/success_rate is better; lower avg_invalid/avg_redundant_repeats/avg_steps_to_first_score is better.

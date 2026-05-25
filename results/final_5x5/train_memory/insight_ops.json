@@ -1,0 +1,124 @@
+[
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "operation": "ADD",
+    "pattern": "Recipe reading without immediate action execution"
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_00.z8",
+    "operation": "ADD",
+    "pattern": "Pointless container manipulation without purpose"
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "Recipe reading without immediate action execution",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "Pointless container manipulation without purpose",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "operation": "ADD",
+    "pattern": "Cooking ingredient with wrong appliance causes immediate loss"
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_01.z8",
+    "operation": "ADD",
+    "pattern": "Missing required ingredient not found in initial search"
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "Cooking ingredient with wrong appliance causes immediate loss",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "Missing required ingredient not found in initial search",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "operation": "ADD",
+    "pattern": "After reading a recipe, the agent failed to create and follow a step-by-step execution plan, instead treating ingredient acquisition as the terminal goal."
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_02.z8",
+    "operation": "ADD",
+    "pattern": "The agent ate a raw ingredient instead of cooking it, which immediately ended the game with a minimal score."
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "After reading a recipe, the agent failed to create and follow a step-by-step execution plan, instead treating ingredient acquisition as the terminal goal.",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "The agent ate a raw ingredient instead of cooking it, which immediately ended the game with a minimal score.",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "operation": "ADD",
+    "pattern": "Recipe-driven task with specific ingredient list and ordered preparation steps"
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_03.z8",
+    "operation": "ADD",
+    "pattern": "Missing ingredients require systematic exploration of all accessible rooms"
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "Recipe-driven task with specific ingredient list and ordered preparation steps",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "operation": "BACKWARD_PENALTY",
+    "pattern": "Missing ingredients require systematic exploration of all accessible rooms",
+    "old_score": 1,
+    "new_score": -1,
+    "episode_success": false,
+    "removed": true
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "operation": "ADD",
+    "pattern": "Recipe-driven cooking tasks require strict adherence to a multi-step procedure with tool prerequisites."
+  },
+  {
+    "game": "data/complex_cooking_20/train/game_04.z8",
+    "operation": "ADD",
+    "pattern": "Incomplete ingredient discovery blocks all recipe progress."
+  }
+]
